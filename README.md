@@ -20,7 +20,7 @@
 
 ![Alt Tag](https://cdn.phototourl.com/anon/2026-12-07-4c6f65a1-17a5-4658-bef2-a623859c4e3e.webp)
 ![Alt Tag](https://cdn.phototourl.com/anon/2026-12-07-da78c245-df05-4dd8-b935-bb6b8f41af33.webp)
-![Alt Tag](https://i.postimg.cc/wB1LfTjh/IMG-0379.webp)
+![Alt Tag](https://cdn.phototourl.com/anon/2026-12-07-74c9eeae-0242-4d5c-83ec-5faaee9989c7.webp)
 ![Alt Tag](https://i.postimg.cc/tJJjPf53/IMG-0377.webp)
 ![Alt Tag](https://i.postimg.cc/c4VSgF8f/IMG-0376.webp)
 ![Alt Tag](https://i.postimg.cc/g0cmmnZZ/IMG-0359.webp)
