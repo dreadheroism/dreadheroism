@@ -27,7 +27,7 @@
 ![Alt Tag](https://i.postimg.cc/pLCMGR6p/IMG-0358.webp)
 ![Alt Tag](https://i.postimg.cc/Nf83FQBc/IMG-0367.webp)
 ![Alt Tag](https://i.postimg.cc/kXqNnsBB/IMG-0366.webp)
-![Alt Tag](https://i.ibb.co/Mk0rFVmk/IMG-0372.webp)
+![Alt Tag](https://i.ibb.co/27kSwKHW/IMG-0375.webp)
 ![Alt Tag](https://i.postimg.cc/3NFt8Jpm/IMG-0374.webp)
 ![Alt Tag](https://i.postimg.cc/pXks3rPy/IMG-0373.webp)
 ![Alt Tag](https://i.postimg.cc/Zqvj9Lp0/IMG-0372.webp)
